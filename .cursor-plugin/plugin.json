@@ -1,0 +1,44 @@
+{
+  "name": "ozon-prices",
+  "version": "1.0.0",
+  "description": "Цены и наличие товаров Ozon в чате: для всех и по карте Ozon Банка, остаток, срок доставки. Без Chrome и капчи.",
+  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "repository": "https://github.com/mpdata-dev/ozon-prices-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ozon",
+    "ozon-mcp",
+    "mcp",
+    "озон",
+    "prices",
+    "stock",
+    "price-monitoring",
+    "marketplace"
+  ],
+  "author": {
+    "name": "mpdata"
+  },
+  "displayName": "Цены Ozon",
+  "logo": "assets/logo.svg",
+  "mcpServers": {
+    "mpdata": {
+      "url": "https://api.mpdata.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MPDATA_API_KEY}"
+      }
+    }
+  },
+  "variables": {
+    "type": "object",
+    "properties": {
+      "MPDATA_API_KEY": {
+        "type": "string",
+        "title": "Ключ mpdata",
+        "description": "Бесплатно, без карты: https://app.mpdata.dev/keys?new=1"
+      }
+    },
+    "required": [
+      "MPDATA_API_KEY"
+    ]
+  }
+}

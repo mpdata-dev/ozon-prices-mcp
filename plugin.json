@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ozon-prices",
+  "version": "1.0.0",
+  "description": "Цены и наличие товаров Ozon в чате: для всех и по карте Ozon Банка, остаток, срок доставки. Без Chrome и капчи.",
+  "author": {
+    "name": "mpdata",
+    "url": "https://mpdata.dev"
+  },
+  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "repository": "https://github.com/mpdata-dev/ozon-prices-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ozon",
+    "ozon-mcp",
+    "mcp",
+    "озон",
+    "prices",
+    "stock",
+    "price-monitoring",
+    "marketplace"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Цены Ozon",
+        "shortDescription": "Цены и остатки чужих товаров Ozon",
+        "developerName": "mpdata",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://mpdata.dev",
+        "defaultPrompt": [
+          "Сколько стоит на Ozon товар 6216642010 для всех и по карте?",
+          "Найди на Ozon самые дешёвые беспроводные наушники до 3 500 ₽"
+        ],
+        "brandColor": "#14265A",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
