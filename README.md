@@ -236,11 +236,4 @@ npx skills add mpdata-dev/ozon-prices-mcp
 
 В репозитории лежат файлы подключения, навык и примеры ответов, сам сервер работает у нас. [Чью работу взяли](THIRD_PARTY.md). Лицензия [MIT](LICENSE).
 
-<a href="https://github.com/mpdata-dev/ozon-wb-price-watch"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/next-phone-dark.png">
-  <source media="(max-width: 600px)" srcset="assets/next-phone-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" width="100%" alt="Бот сам проверит цену каждый день. Поставить бота в Telegram">
-</picture></a>
-
 А места и рекламу в поиске Wildberries покажет [wildberries-competitors-mcp](https://github.com/mpdata-dev/wildberries-competitors-mcp).
