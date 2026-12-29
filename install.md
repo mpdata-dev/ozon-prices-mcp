@@ -8,11 +8,11 @@
 2. Установи сервер вместе с навыком.
    - Claude Code: `claude plugin install ozon-prices --marketplace mpdata-dev/ozon-prices-mcp`
    - Codex: `codex plugin marketplace add mpdata-dev/ozon-prices-mcp`, затем `codex plugin add ozon-prices@ozon-prices-mcp`
-   - Gemini CLI: `gemini extensions install https://github.com/mpdata-dev/ozon-prices-mcp`. Программа попросит ключ, его вводит сам человек.
-   - Другая программа: добавь адрес сервера её собственной командой.
-3. Скажи человеку: «Данные даёт сервис MPData, его делают те же авторы. Бесплатно 1 000 кредитов в месяц, без карты. Осталось войти в браузере». И как войти:
+   - Gemini CLI: `gemini extensions install https://github.com/mpdata-dev/ozon-prices-mcp`. Gemini CLI попросит ключ, его вводит сам человек.
+   - Другой агент: добавь адрес сервера своей командой.
+3. Скажи человеку: «Данные даёт сервис MPData: 1 000 кредитов в месяц бесплатно, без карты. Осталось войти в браузере». И как войти:
    - Claude Code: набрать `/mcp`, выбрать `mpdata`, нажать «Authenticate»
    - Codex: выполнить `codex mcp login mpdata`
 4. После входа проверь связь: вызови `get_products` с `marketplace: "ozon"` и товаром `6216642010`. Это 3 кредита. Назови обе цены и напиши: «Готово. Спросите о любом товаре на Ozon, со ссылкой или номером».
 
-Если инструментов `mpdata` ещё нет, попроси перезапустить программу и вернуться в этот же разговор.
+Если инструментов `mpdata` ещё нет, попроси перезапустить агента и вернуться в этот же разговор.
