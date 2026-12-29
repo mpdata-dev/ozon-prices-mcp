@@ -1,6 +1,7 @@
 ---
 name: ozon-prices
 description: "Узнаёт на Ozon цену товара для всех и по карте Ozon Банка, остаток и срок доставки. Используй, когда спрашивают «сколько стоит на Озоне», «какая цена у конкурента на Ozon», «есть ли в наличии», «сколько осталось», «где на Ozon дешевле», присылают ссылку ozon.ru или артикул Ozon. Не подходит для места в поиске Wildberries и для своего кабинета продавца. Live prices and stock of Ozon products through the MPData MCP server."
+license: MIT
 ---
 
 # Цены и наличие на Ozon
