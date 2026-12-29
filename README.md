@@ -34,7 +34,7 @@ MCP — это способ подключить к чату внешний се
 
 ## <a id="install"></a><img src="assets/h-install.svg" height="28" align="absmiddle" alt="">Установка
 
-Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Этого хватит, чтобы 1 000 раз проверить остаток или 333 раза узнать обе цены.
+Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Этого хватит, чтобы 1 000 раз проверить остаток или 333 раза узнать обе цены.
 
 До первого ответа три шага:
 
@@ -75,7 +75,7 @@ claude plugin install ozon-prices --marketplace mpdata-dev/ozon-prices-mcp
 
 ### Другие программы
 
-Данные и здесь даёт наш сервис mpdata. Откройте свою программу:
+Данные и здесь даёт наш сервис MPData. Откройте свою программу:
 
 <details>
 <summary><b>ChatGPT</b>: в браузере, на тарифах Business, Enterprise и Edu</summary>
