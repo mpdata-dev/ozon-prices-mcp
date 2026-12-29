@@ -78,7 +78,7 @@ claude plugin install ozon-prices --marketplace mpdata-dev/ozon-prices-mcp
 <details>
 <summary><b>ChatGPT</b>: в браузере, на тарифах Business, Enterprise и Edu</summary>
 
-Свой сервер можно добавить только на тарифах Business, Enterprise и Edu ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
+Свой сервер можно добавить только на тарифах Business, Enterprise и Edu. На Business это могут сделать администраторы и владельцы, на Enterprise и Edu ещё и участники, которым администратор дал разрешение ([справка OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). С личным аккаунтом используйте Claude, подойдёт и бесплатный.
 
 1. Откройте в браузере [страницу плагинов](https://chatgpt.com/plugins), нажмите «+» → «Add custom MCP server» и введите любое название.
 2. Вставьте `https://api.mpdata.dev/mcp` в поле «Connection» и выберите «OAuth».
@@ -104,9 +104,9 @@ codex mcp login mpdata
 <details>
 <summary><b>Cursor</b>: кнопка и вход в браузере</summary>
 
-Нажмите [«Добавить в Cursor»](https://cursor.com/en/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiJ9fQ%3D%3D), подтвердите установку, войдите и нажмите «Разрешить». Cursor теперь называется Grok Build, шаги те же.
+Нажмите [«Добавить в Cursor»](https://cursor.com/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiJ9fQ%3D%3D), подтвердите установку, войдите и нажмите «Разрешить». Cursor теперь называется Grok Build, шаги те же.
 
-Если вход не открылся, добавьте в файл `~/.cursor/mcp.json` и вставьте свой [API-ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp) вместо `ваш-ключ`:
+Если вход не открылся, откройте файл `~/.cursor/mcp.json`. Если других серверов в нём нет, замените всё содержимое этими настройками и вставьте свой [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp) вместо `ваш-ключ`:
 
 ```json
 {
@@ -119,7 +119,7 @@ codex mcp login mpdata
 }
 ```
 
-Если в файле уже есть `mcpServers`, добавьте `mpdata` внутрь через запятую. Сохраните файл и перезапустите Cursor.
+Если другие серверы есть, замените только настройки `mpdata`. Если `mpdata` ещё нет, добавьте его после последнего сервера через запятую. Сохраните файл и перезапустите Cursor.
 
 </details>
 
