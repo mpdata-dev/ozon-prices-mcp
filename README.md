@@ -34,7 +34,7 @@ MCP — это способ подключить к чату внешний се
 
 ## <a id="install"></a><img src="assets/h-install.svg" height="28" align="absmiddle" alt="">Установка
 
-Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp). Бесплатно 1 000 кредитов в месяц, карта не нужна. Этого хватит, чтобы 1 000 раз проверить остаток или 333 раза узнать обе цены.
+Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp). Бесплатно 1 000 кредитов в месяц, без карты. Этого хватит, чтобы 1 000 раз проверить остаток или 333 раза узнать обе цены.
 
 До первого ответа три шага:
 
