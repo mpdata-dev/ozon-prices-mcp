@@ -1,6 +1,6 @@
 {
   "name": "ozon-prices",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Цены и наличие товаров Ozon в чате: для всех и по карте Ozon Банка, остаток, срок доставки",
   "homepage": "https://mpdata.dev/docs/start/mcp",
   "repository": "https://github.com/mpdata-dev/ozon-prices-mcp",
