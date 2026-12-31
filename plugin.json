@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ozon-prices",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Цены и наличие товаров Ozon в чате: для всех и по карте Ozon Банка, остаток, срок доставки",
   "author": {
     "name": "MPData",
