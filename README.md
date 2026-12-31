@@ -34,7 +34,7 @@ MCP — это способ подключить к чату внешний се
 
 ## <a id="install"></a><img src="assets/h-install.svg" height="28" align="absmiddle" alt="">Установка
 
-Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp). Есть бесплатный тариф, без карты.
+Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp). Есть бесплатный тариф, без карты.
 
 До первого ответа три шага:
 
@@ -106,7 +106,7 @@ codex mcp login mpdata
 
 Нажмите [«Добавить в Cursor»](https://cursor.com/install-mcp?name=mpdata&config=eyJ1cmwiOiJodHRwczovL2FwaS5tcGRhdGEuZGV2L21jcCIsImF1dGgiOnsiQ0xJRU5UX0lEIjoiaHR0cHM6Ly9jdXJzb3IuY29tL29hdXRoL21jcC1jbGllbnQuanNvbiJ9fQ%3D%3D), подтвердите установку, войдите и нажмите «Разрешить». Cursor теперь называется Grok Build, шаги те же.
 
-Если вход не открылся, откройте файл `~/.cursor/mcp.json`. Если других серверов в нём нет, замените всё содержимое этими настройками и вставьте свой [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp) вместо `ваш-ключ`:
+Если вход не открылся, откройте файл `~/.cursor/mcp.json`. Если других серверов в нём нет, замените всё содержимое этими настройками и вставьте свой [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp) вместо `ваш-ключ`:
 
 ```json
 {
@@ -133,7 +133,7 @@ codex mcp login mpdata
 <details>
 <summary><b>Gemini CLI</b>: одна команда и ключ, вместе с навыком</summary>
 
-При установке Gemini CLI попросит [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp).
+При установке Gemini CLI попросит [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp).
 
 ```bash
 gemini extensions install https://github.com/mpdata-dev/ozon-prices-mcp
@@ -164,10 +164,10 @@ https://api.mpdata.dev/mcp
 
 | Что случилось | Что сделать |
 |---|---|
-| Вход в браузере не открылся | Передайте [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp) в заголовке `Authorization: Bearer ваш-ключ` |
+| Вход в браузере не открылся | Передайте [ключ](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp) в заголовке `Authorization: Bearer ваш-ключ` |
 | Claude Code не знает `--marketplace` | Обновите Claude Code: `claude update` |
 | `mpdata` уже подключён для Wildberries | Второй раз не нужно, поставьте только [навык](https://github.com/mpdata-dev/ozon-prices-mcp#skill) |
-| Другая ошибка | Найдите её [в документации](https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=readme&utm_content=ozon-prices-mcp#если-не-получилось) |
+| Другая ошибка | Найдите её [в документации](https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp#если-не-получилось) |
 
 ## <img src="assets/h-ask.svg" height="28" align="absmiddle" alt="">Как спросить
 

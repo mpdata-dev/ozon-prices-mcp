@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ozon-prices",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Цены и наличие товаров Ozon в чате: для всех и по карте Ozon Банка, остаток, срок доставки",
   "author": {
     "name": "MPData",
-    "url": "https://mpdata.dev"
+    "url": "https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp"
   },
-  "homepage": "https://mpdata.dev/docs/start/mcp",
+  "homepage": "https://mpdata.dev/docs/start/mcp?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp",
   "repository": "https://github.com/mpdata-dev/ozon-prices-mcp",
   "license": "MIT",
   "keywords": [
@@ -30,7 +30,7 @@
         "capabilities": [
           "Read"
         ],
-        "websiteURL": "https://mpdata.dev",
+        "websiteURL": "https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp",
         "defaultPrompt": [
           "Сколько стоит на Ozon товар 6216642010 для всех и по карте?",
           "Найди на Ozon самые дешёвые беспроводные наушники до 3 500 ₽"
