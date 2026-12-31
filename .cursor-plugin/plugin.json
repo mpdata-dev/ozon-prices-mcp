@@ -1,6 +1,6 @@
 {
   "name": "ozon-prices",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Цены и наличие товаров Ozon в чате: для всех и по карте Ozon Банка, остаток, срок доставки",
   "homepage": "https://mpdata.dev/docs/start/mcp",
   "repository": "https://github.com/mpdata-dev/ozon-prices-mcp",
@@ -34,7 +34,7 @@
       "MPDATA_API_KEY": {
         "type": "string",
         "title": "Ключ MPData",
-        "description": "Бесплатно, без карты: https://app.mpdata.dev/keys?new=1"
+        "description": "Данные даёт MPData. Есть бесплатный тариф, без карты. Создать ключ: https://app.mpdata.dev/keys?new=1"
       }
     },
     "required": [
