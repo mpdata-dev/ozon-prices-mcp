@@ -218,8 +218,6 @@ https://api.mpdata.dev/mcp
 | Реквизиты продавца и сертификаты товара | `get_sellers`, `get_documents` |
 | Фильтры, бренды, продавцы и категории для поиска | `get_filters`, `find_brands_or_sellers`, `browse_categories` |
 
-Сервер только читает и ничего не меняет.
-
 ## <a id="skill"></a><img src="assets/h-skill.svg" height="28" align="absmiddle" alt="">Навык для агента
 
 [`ozon-prices`](skills/ozon-prices/SKILL.md) подсказывает агенту, какую из двух цен назвать. Без него сервер тоже работает.
@@ -232,7 +230,7 @@ npx skills add mpdata-dev/ozon-prices-mcp
 
 ## <img src="assets/h-talk.svg" height="28" align="absmiddle" alt="">Обратная связь
 
-Если ответ кажется странным или чего-то не хватает, [напишите нам](https://github.com/mpdata-dev/ozon-prices-mcp/issues). Ключ не присылайте.
+Если ответ кажется странным или чего-то не хватает, [напишите нам](https://github.com/mpdata-dev/ozon-prices-mcp/issues).
 
 [Сторонние компоненты](THIRD_PARTY.md). Лицензия [MIT](LICENSE).
 
