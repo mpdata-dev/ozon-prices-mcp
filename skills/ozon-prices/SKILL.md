@@ -56,6 +56,6 @@ ID товара — цифры в конце ссылки `ozon.ru/product/…`.
 ## Если не получилось
 
 - **Инструментов `mpdata` нет или ошибка 401.** Нужно войти. Claude Code: `/mcp`, выбрать `mpdata`, подтвердить вход в браузере. Для входа по ключу дай ссылку: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp. Скажи: «Данные даёт MPData. Есть бесплатный тариф, без карты». Не проси прислать ключ в чат.
-- **`insufficient_credits`.** Не повторяй запрос. Покажи, что успел узнать, и напиши: «Кредиты закончились. Докупить: <https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp>».
+- **`insufficient_credits`.** Не повторяй запрос. Покажи, что успел узнать, и напиши: «Не хватает кредитов. [Докупить](https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-prices-mcp)».
 - **`rate_limited`, `timeout`, `unavailable`, `upstream_error`.** Подожди `retry_after_seconds` и повтори один раз. Снова ошибка — так и скажи.
 - **Ничего не пришло.** Напиши причину. Цену не вспоминай, не ищи в сети и не придумывай.
